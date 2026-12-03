@@ -72,7 +72,7 @@ That trial was in women already past menopause and already showing low bone mass
 ## How to Train Through Perimenopause This Week
 
 1. **Lift two or three times a week.** Full body. Squat, hinge, push, pull, and carry patterns. This is the habit that holds muscle through the drop in lean mass.
-2. **Work in the 5 to 10 rep range for your main lifts.** Finish each set with 1 to 3 reps left in the tank. Heavier sets are what the bone trial further down used, and they give you more for your time than endless light sets.
+2. **Work in the 5 to 10 rep range for your main lifts.** Finish each set with 1 to 3 reps left in the tank. Heavier sets are what the bone trial above used, and they give you more for your time than endless light sets.
 3. **Use a simple readiness check.** Before each session, rate your sleep and energy from 1 to 5. If both are 2 or lower, keep the session but drop a set or lower the load about 10%.
 4. **Add short impact or power work if your joints allow.** Small hops, step-ups done with intent, or medicine ball throws, a few sets of 5. Skip anything that hurts and ask a coach to scale it.
 5. **Protect sleep where you can.** A consistent wake time and a cool bedroom are reasonable places to start. If hot flashes or night sweats are wrecking your sleep, that is worth a conversation with your clinician.
