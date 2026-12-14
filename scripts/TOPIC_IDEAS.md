@@ -187,6 +187,7 @@
 
 61. ✅ Written (2026-10-22) How Much Cardio Do You Actually Need After 50?
 62. ✅ Written (2026-10-23) Can Strength Training Replace Cardio for Heart Health After 50?
+73. ✅ Written (2026-12-14) Is Rucking Worth It After 50?
 
 ### Posture & Mobility
 
