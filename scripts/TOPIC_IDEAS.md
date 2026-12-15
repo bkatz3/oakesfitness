@@ -182,6 +182,7 @@
 58. ✅ Written (2026-11-10) How to Return to Lifting After a Hip Replacement
 59. ✅ Written (2026-10-19) What Causes Frozen Shoulder After 50 and How Training Helps
 60. ✅ Written (2026-12-08) Should You Ice or Heat an Injury After 50?
+74. ✅ Written (2026-12-15) How to Shovel Snow Safely After 50
 
 ### Cardio & Conditioning (Batch 2)
 
