@@ -166,6 +166,7 @@
 
 52. ✅ Written (2026-10-26) Can You Build Muscle in a Calorie Deficit After 50?
 53. ✅ Written (2026-10-12) Why Grip Endurance Matters as Much as Grip Strength After 50
+75. ✅ Written (2026-12-23) Do You Lose Muscle Over a Week or Two Off After 50?
 
 ### Bone & Connective Tissue (Batch 3)
 
