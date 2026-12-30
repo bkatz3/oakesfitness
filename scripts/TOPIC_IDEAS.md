@@ -200,6 +200,7 @@
 
 65. ✅ Written (2026-11-11) Is Collagen Worth Taking After 50 for Joints and Muscle?
 66. ✅ Written (2026-12-01) Do Omega-3s Help With Joint Pain and Muscle Recovery After 50?
+77. ✅ Written (2026-12-29) Does Magnesium Help Sleep or Cramps After 50?
 
 ### Habits & Mindset
 
