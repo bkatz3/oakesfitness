@@ -172,6 +172,7 @@
 
 54. ✅ Written (2026-10-13) What Is a DEXA Scan and Should You Get One After 50?
 55. ✅ Written (2026-10-14) Why Cartilage Wears Down Faster After 50 (and What Slows It)
+78. ✅ Written (2026-12-30) Is Jumping Safe After 50? Impact Training for Bone, and Who Should Skip It
 
 ### Brain & Mental Health (Batch 3)
 
